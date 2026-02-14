@@ -48,16 +48,24 @@ const messages = {
   ],
 };
 
+let lastMessage = null;
+
 // Define the period
 function getPeriod(hour) {
   return hour < 12 ? "morning" : hour < 18 ? "afternoon" : "evening";
 }
 
-// pick up random item
-let lastMessage = "";
-function getRandomItem(arr) {
-  const index = Math.floor(Math.random() * arr.length);
-  return arr[index];
+// pick up random item to not repeat the previous sentence
+function getRandomItem(array) {
+    let randomMessage;
+
+    do {
+        const index = Math.floor(Math.random() * array.length);
+        randomMessage = array[index];
+    } while (randomMessage === lastMessage);
+
+    lastMessage = randomMessage;
+    return randomMessage;
 }
 
 // generates the message
