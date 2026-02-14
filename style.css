@@ -1,0 +1,35 @@
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: "Montserrat", sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 10px;
+}
+
+button {
+    max-width: 200px;
+    padding: 5px 10px;
+    border-color:darkgoldenrod;
+    background-color:chocolate;
+    color: bisque;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+p {
+    text-align: center;
+    font-family: "Lavishly Yours", cursive;
+    font-size: 3rem ;
+    line-height: 45px;
+    padding: 10px !important;
+    margin: 10px;
+}
